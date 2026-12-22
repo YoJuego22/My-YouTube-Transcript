@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "name": "yt-transcript",
+  "title": "YouTube Transcript (unofficial)",
+  "version": "1.0.0",
+  "author": "YoJuego22",
+  "license": "MIT",
+  "description": "Reads the captions of a YouTube video, with timestamps, and can save them as SRT, VTT or text. No key needed. Uses an undocumented YouTube endpoint: not affiliated with YouTube or Google.",
+  "tools": {
+    "yt_transcript": "read"
+  },
+  "settings": {
+    "languages": {
+      "type": "text",
+      "label": "Preferred languages",
+      "help": "Language codes in order of preference, separated by commas (es, en). Empty: the video's own language.",
+      "default": "es, en"
+    }
+  }
+}
