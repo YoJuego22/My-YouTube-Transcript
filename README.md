@@ -99,4 +99,4 @@ time and which its terms may not allow. YouTube's Developer Policies forbid scra
 applications that use the official YouTube API, so do not bundle this add-on with one. Whoever installs it is
 responsible for its use.
 
-Released under the MIT license.
+Released under the [MIT license](LICENSE).
